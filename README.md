@@ -1,6 +1,11 @@
-# 💫 About Me:
-🔭 I’m currently working IT engineer<br>👯 I’m looking to collaborate on software testing<br>🤝 I’m looking for help with <br>🌱 I’m currently learning testing<br>💬 Ask me about testing<br>⚡ Fun fact
+💫 About Me
 
+🔭 IT Quality Assurance Associate / IT Engineer working in a regulated enterprise environment
+🧪 Actively building skills in Manual Software Testing & QA processes
+👯 Open to collaborating on testing projects, test case writing, and QA practice repos
+🌱 Currently learning STLC, test case design, defect lifecycle, and API testing basics
+💬 Ask me about Manual Testing, Test Documentation, User Access Management, QA compliance
+⚡ Fun fact: I prefer finding bugs over writing features — quality first, always.
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Yash0_312) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shreyash.patil1) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:shreyashp400@gmail.com) 
